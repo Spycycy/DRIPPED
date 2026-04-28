@@ -1,5 +1,14 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Deployment
+
+This project is deployed on Vercel with automatic deployments from GitHub. To update the live site, make your changes and run:
+```bash
+git add .
+git commit -m "your update message"
+git push
+```
+
 ## Getting Started
 
 First, run the development server:
